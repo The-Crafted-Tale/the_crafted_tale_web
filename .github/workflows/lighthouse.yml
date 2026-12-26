@@ -21,7 +21,7 @@ jobs:
 
       - name: Run Lighthouse audit — Desktop
         id: lighthouse
-        uses: treosh/lighthouse-ci-action@v12
+        uses: treosh/lighthouse-ci-action@v13
         with:
           urls: ${{ github.event.deployment_status.target_url }}?x-vercel-protection-bypass=${{ secrets.VERCEL_AUTOMATION_BYPASS_SECRET }}
           configPath: ./lighthouserc.json
@@ -41,7 +41,7 @@ jobs:
 
       - name: Run Lighthouse audit — Mobile
         id: lighthouse
-        uses: treosh/lighthouse-ci-action@v12
+        uses: treosh/lighthouse-ci-action@v13
         with:
           urls: ${{ github.event.deployment_status.target_url }}?x-vercel-protection-bypass=${{ secrets.VERCEL_AUTOMATION_BYPASS_SECRET }}
           configPath: ./lighthouserc.mobile.json
